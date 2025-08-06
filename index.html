@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Protyoya's resume</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #181a1b;
+      color: #fff;
+      font-family: 'Segoe UI', 'Arial', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      position: relative;
+      overflow-x: hidden;
+    }
+    .grain-overlay {
+      position: fixed;
+      top: 0; left: 0; width: 100vw; height: 100vh;
+      pointer-events: none;
+      z-index: 2;
+      mix-blend-mode: lighten;
+    }
+    .grain-circle {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.18;
+      filter: blur(32px);
+      pointer-events: none;
+      z-index: 2;
+    }
+    .grain1 { width: 220px; height: 220px; background: #ff6a00; top: 10%; left: 5%; opacity: 0.45; filter: blur(24px); }
+    .grain2 { width: 180px; height: 180px; background: #ee0979; top: 60%; left: 10%; }
+    .grain3 { width: 160px; height: 160px; background: #43cea2; top: 30%; right: 8%; }
+    .grain4 { width: 200px; height: 200px; background: #185a9d; top: 75%; right: 12%; }
+    .grain5 { width: 120px; height: 120px; background: #fff; top: 50%; left: 45%; opacity: 0.08; }
+    .grain6 { width: 100px; height: 100px; background: #ee0979; top: 20%; right: 30%; }
+    .grain7 { width: 140px; height: 140px; background: #43cea2; top: 80%; left: 40%; }
+    .grain8 { width: 90px; height: 90px; background: #ff6a00; top: 35%; left: 70%; }
+    .container {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 900px;
+      margin: 40px auto 0 auto;
+      padding: 24px 0 24px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 32px;
+      letter-spacing: 1px;
+      background: linear-gradient(90deg, #ff6a00, #ee0979, #43cea2, #185a9d);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: #fff;
+      -webkit-text-fill-color: #fff;
+    }
+    .pdf-viewer {
+      width: 100%;
+      min-height: 80vh;
+      box-shadow: 0 4px 32px 0 #000a, 0 1.5px 8px 0 #0005;
+      border-radius: 12px;
+      background: #23272a;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .pdf-viewer embed {
+      width: 100%;
+      height: 80vh;
+      border: none;
+      background: #23272a;
+    }
+    @media (max-width: 600px) {
+      .container { max-width: 100vw; padding: 12px 0; }
+      .pdf-viewer, .pdf-viewer embed { height: 60vh; }
+      h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="grain-overlay">
+    <div class="grain-circle grain1"></div>
+    <div class="grain-circle grain2"></div>
+    <div class="grain-circle grain3"></div>
+    <div class="grain-circle grain4"></div>
+    <div class="grain-circle grain5"></div>
+    <div class="grain-circle grain6"></div>
+    <div class="grain-circle grain7"></div>
+    <div class="grain-circle grain8"></div>
+  </div>
+  <div class="container">
+    <h1>Protyoya's resume</h1>
+    <div class="pdf-viewer">
+      <embed src="CV Protyoya print (7).pdf" type="application/pdf">
+    </div>
+  </div>
+</body>
+</html>
